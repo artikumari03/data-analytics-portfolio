@@ -1,0 +1,17 @@
+# Data Analytics Portfolio — Arti Kumari
+
+Certified Data Analyst (DataMites) and Data Analyst Intern. These projects use SQL, Power BI, Excel and statistics to turn raw data into business recommendations.
+
+**LinkedIn:** [linkedin.com/in/arti-kumari-957116402](https://www.linkedin.com/in/arti-kumari-957116402) · **Email:** artikumari8236@gmail.com
+
+## Projects
+
+| # | Project | Tools | Highlights |
+| --- | --- | --- | --- |
+| 01 | [HR Analytics Dashboard](01-hr-analytics) | Power BI, statistics | 22,214 employee records; 17.7% attrition tested with chi-square and confidence intervals; 24-month retention plan |
+| 02 | [CSAT Analytics](02-csat-analytics) | Power BI | 32,740 calls; showed sentiment, not speed, drives satisfaction; 71% of calls are billing questions |
+| 03 | [IMDB Movies Analysis](03-imdb-movies-sql) | MySQL | SQL analysis of movie, genre, rating and box-office data |
+| 04 | [Medical Data History Analysis](04-medical-data-sql) | MySQL | SQL analysis of hospital patient and admissions data |
+
+## Skills shown
+SQL (joins, subqueries, window functions) · Power BI (DAX, Power Query, data modelling) · Excel · exploratory data analysis · hypothesis testing · data validation · business reporting and presentations
