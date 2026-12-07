@@ -1,0 +1,14 @@
+check_name,value
+"orders: total rows",1048575
+"orders: eval_set = prior",985475
+"orders: eval_set = test",23004
+"orders: eval_set = train",40096
+"orders: first orders (days_since_prior_order IS NULL)",0
+"order_products_train: total rows",1048575
+"order_products_train: distinct orders",99574
+"order_products_train: orders found in orders table",30252
+"order_products_train: distinct products",36864
+"order_products_train: overall reorder rate (x10000)",5985
+"products: total",49355
+"products: in aisle "missing"",1254
+"products: never ordered in order_products_train",12740

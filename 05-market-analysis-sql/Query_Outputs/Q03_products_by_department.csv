@@ -1,0 +1,22 @@
+department_id,department,total_products,pct_of_products
+11,"personal care",6524,13.22
+19,snacks,6221,12.60
+13,pantry,5331,10.80
+7,beverages,4324,8.76
+1,frozen,3982,8.07
+16,"dairy eggs",3428,6.95
+17,household,3068,6.22
+15,"canned goods",2073,4.20
+9,"dry goods pasta",1845,3.74
+4,produce,1671,3.39
+3,bakery,1506,3.05
+20,deli,1312,2.66
+21,missing,1254,2.54
+6,international,1131,2.29
+14,breakfast,1113,2.26
+18,babies,1071,2.17
+5,alcohol,1049,2.13
+8,pets,968,1.96
+12,"meat seafood",903,1.83
+2,other,543,1.10
+10,bulk,38,0.08

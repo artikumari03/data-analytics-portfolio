@@ -1,0 +1,135 @@
+aisle,order_lines,avg_reorder_rate
+milk,24670,0.7923
+"water seltzer sparkling water",27879,0.7379
+"fresh fruits",113658,0.7353
+eggs,14902,0.7269
+"packaged produce",10136,0.7139
+cream,9255,0.6954
+"soy lactosefree",19924,0.6871
+yogurt,41573,0.6862
+"white wines",815,0.6810
+bread,17761,0.6806
+"packaged vegetables fruits",59341,0.6567
+"cat food care",2176,0.6558
+"breakfast bakery",7445,0.6545
+"soft drinks",12279,0.6531
+refrigerated,17620,0.6523
+"tofu meat alternatives",3876,0.6463
+"frozen breakfast",7320,0.6463
+"energy sports drinks",3494,0.6434
+"mint gum",743,0.6406
+"poultry counter",3986,0.6357
+"prepared meals",3084,0.6342
+"trail mix snack mix",1080,0.6324
+"fresh dips tapenades",11374,0.6158
+coffee,6291,0.6145
+"fresh vegetables",114214,0.6078
+"breakfast bars pastries",2379,0.6061
+spirits,710,0.6056
+"lunch meat",12502,0.6040
+"juice nectars",10476,0.6039
+butter,8013,0.6030
+"fruit vegetable snacks",5075,0.6014
+"prepared soups salads",2223,0.6005
+"beers coolers",1414,0.6004
+"frozen pizza",5876,0.5992
+"packaged cheese",31453,0.5988
+"frozen meals",13817,0.5982
+"energy granola bars",13161,0.5970
+"chips pretzels",23280,0.5961
+"dog food care",1216,0.5946
+crackers,14740,0.5877
+"frozen vegan vegetarian",3588,0.5875
+cereal,12377,0.5871
+"popcorn jerky",5256,0.5871
+granola,2863,0.5864
+"other creams cheeses",9689,0.5859
+"bulk dried fruits vegetables",551,0.5826
+"red wines",957,0.5810
+"hot dogs bacon sausage",9626,0.5785
+"packaged poultry",2674,0.5729
+"candy chocolate",8610,0.5677
+"cookies cakes",7500,0.5641
+"frozen produce",17076,0.5603
+"canned fruit applesauce",3054,0.5602
+"tortillas flat bread",6305,0.5600
+"frozen meat seafood",2558,0.5594
+"refrigerated pudding desserts",1326,0.5573
+"frozen breads doughs",1120,0.5545
+"packaged seafood",690,0.5507
+"paper goods",9619,0.5503
+"fresh pasta",1253,0.5499
+"seafood counter",799,0.5482
+"baby food formula",9990,0.5477
+"frozen appetizers sides",6645,0.5455
+"canned meals beans",8862,0.5441
+"baby accessories",239,0.5439
+"meat counter",2381,0.5435
+"buns rolls",3812,0.5417
+"packaged meat",1173,0.5396
+"bulk grains rice dried goods",484,0.5393
+"fresh herbs",11345,0.5385
+"specialty wines champagnes",361,0.5291
+tea,6994,0.5275
+"nuts seeds dried fruit",9375,0.5223
+"canned meat seafood",2255,0.5091
+"specialty cheeses",2814,0.5089
+"hot cereal pancake mixes",4766,0.5065
+"pasta sauce",7175,0.5052
+"bakery desserts",1125,0.5031
+"instant foods",7421,0.5029
+spreads,9183,0.5003
+"protein meal replacements",1224,0.4943
+"dry pasta",8583,0.4849
+"preserved dips spreads",3919,0.4838
+"diapers wipes",852,0.4824
+"ice cream ice",16863,0.4786
+"frozen juice",205,0.4780
+"frozen dessert",696,0.4727
+"pickled goods olives",3746,0.4674
+laundry,3474,0.4632
+"canned jarred vegetables",9536,0.4532
+"soup broth bouillon",11413,0.4484
+"indian foods",555,0.4432
+"cocoa drink mixes",793,0.4313
+digestion,849,0.4252
+"latino foods",2584,0.4226
+"grains rice dried goods",4665,0.4189
+"doughs gelatins bake mixes",3505,0.4185
+"plates bowls cups flatware",1452,0.4098
+"dish detergents",2911,0.4040
+other,1355,0.3919
+missing,6220,0.3834
+"honeys syrups nectars",2158,0.3753
+"oils vinegars",8059,0.3731
+"asian foods",5329,0.3614
+"trash bags liners",1235,0.3603
+"kosher foods",476,0.3592
+"oral hygiene",2303,0.3591
+"salad dressing toppings",3652,0.3587
+"body lotions soap",1558,0.3524
+"muscles joints pain relief",673,0.3507
+"facial care",541,0.3494
+soap,2080,0.3490
+"air fresheners candles",788,0.3452
+condiments,7436,0.3392
+"vitamins supplements",1486,0.3345
+"feminine care",786,0.3295
+"cleaning products",4474,0.3216
+"baking ingredients",9796,0.3136
+"shave needs",392,0.2985
+"marinades meat preparation",2215,0.2921
+"ice cream toppings",367,0.2916
+"more household",656,0.2790
+"skin care",407,0.2752
+deodorants,653,0.2695
+"eye ear care",402,0.2662
+"hair care",1095,0.2639
+"food storage",2188,0.2637
+"baby bath body care",245,0.2571
+beauty,203,0.2315
+"first aid",426,0.2254
+"cold flu allergy",1004,0.2181
+"kitchen supplies",333,0.1802
+"baking supplies decor",813,0.1796
+"spices seasonings",6999,0.1647
